@@ -12,7 +12,7 @@ SIS-216 — Modelado, Dinámica de Sistemas y Simulación.
 6. [Pesca sostenible](06_pesca/)
 7. [Comportamiento colectivo: Boids](07_boids/)
 
-Cada carpeta contiene el modelo de NetLogo, los datos CSV, el notebook de Colab y su código Python extraído. Se conservan los nombres y el contenido de los archivos de Drive.
+Cada carpeta contiene el modelo de NetLogo, los datos CSV, el notebook de Colab y su código Python extraído. Se conservan los nombres, el análisis, los resultados y las gráficas. Se retiraron los metadatos personales de Colab y las rutas de Drive de los notebooks y scripts.
 
 ## Informe
 
@@ -20,5 +20,5 @@ Cada carpeta contiene el modelo de NetLogo, los datos CSV, el notebook de Colab 
 
 ## Ejecución
 
-Abrir el modelo correspondiente en NetLogo. Los notebooks y scripts usan pandas y matplotlib y están preparados para Google Colab; las rutas de los CSV corresponden a la carpeta de Drive utilizada en el trabajo. Adaptar únicamente la ruta de lectura si los datos se guardan en otra ubicación.
+Abrir el modelo correspondiente en NetLogo. Los notebooks y scripts usan pandas y matplotlib. Ejecutar desde la carpeta del ejercicio, con su CSV al lado. En Google Colab, subir el CSV correspondiente antes de ejecutar las celdas.
 
